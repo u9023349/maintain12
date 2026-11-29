@@ -3,6 +3,7 @@
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>主辦單位行前注意事項 — 12/13 陽明山山訓</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 * { box-sizing: border-box; }
 body { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; font-size: 16px; line-height: 1.75; color: #222; max-width: 1080px; margin: 0 auto; padding: 28px 24px 80px; background: #fafbfc; }
@@ -241,7 +242,11 @@ code { background: #f1f3f5; padding: 2px 6px; border-radius: 4px; font-size: 14p
 <li><strong>Google 地圖參考（起終點）：</strong> <a href="https://maps.google.com/?q=冷水坑遊客服務站" target="_blank">冷水坑遊客服務站（導航連結）</a></li>
 <li><strong>Google 地圖參考（便當店）：</strong> <a href="https://maps.google.com/?q=台北市北投區自強街123號" target="_blank">阿嬤的灶腳（北投區自強街123號）</a></li>
 </ul>
-<iframe src="https://maps.google.com/maps?q=冷水坑遊客服務站&output=embed" width="100%" height="420"></iframe>
+<div id="trail-map" style="width:100%;height:460px;border:1px solid #ddd;border-radius:8px;margin:14px 0;"></div>
+<p style="font-size:14px;color:#555;margin-top:-6px;">
+  <span style="display:inline-block;width:18px;height:4px;background:#2980b9;vertical-align:middle;margin-right:4px;"></span> <strong>第一圈：</strong>冷水坑 ⇄ 夢幻湖 ⇄ 七星東峰 ⇄ 七星主峰（約 4.2–4.6 km）　
+  <span style="display:inline-block;width:18px;height:0;border-top:4px dashed #e67e22;vertical-align:middle;margin-right:4px;"></span> <strong>第二圈：</strong>冷水坑 ⇄ 菁山吊橋 ⇄ 擎天崗環形（約 5.5–5.8 km）
+</p>
 <blockquote>
 <p>🛰️ <strong>GPX 軌跡檔：</strong> <a href="冷水坑七星山擎天崗山訓路線.gpx" download>冷水坑七星山擎天崗山訓路線.gpx</a>（冷水坑 ⇄ 七星東主峰 ⇄ 擎天崗環形 8 字型關鍵路徑點，<strong>約 10 km / 爬升約 580 m</strong>，可匯入 健行筆記／Hikingbook／Garmin／Strava）</p>
 </blockquote>
@@ -294,7 +299,7 @@ code { background: #f1f3f5; padding: 2px 6px; border-radius: 4px; font-size: 14p
 <h3>A. 取餐與用餐提醒</h3>
 <ul>
 <li><strong>店家資訊：</strong> <strong>阿嬤的灶腳</strong>（台北市北投區自強街123號）</li>
-<li><strong>口味品項：</strong> 招牌、排骨、雞腿、蛋奶素</li>
+<li><strong>口味與價格：</strong> 招牌雙拼（$125）、雞腿飯（$110）、排骨飯（$100）、蛋奶素（$110）</li>
 <li><strong>取餐與送達：</strong> <strong>11:00</strong> 自店家取餐開車上山，<strong>11:50 前</strong>送達冷水坑旅客服務區</li>
 <li><strong>用餐／解散方式：</strong> 12:00 回到冷水坑後發放；<strong>蛋奶素請特別標示</strong>，趕時間的家庭領取便當後可直接解散返家。</li>
 </ul>
@@ -303,10 +308,10 @@ code { background: #f1f3f5; padding: 2px 6px; border-radius: 4px; font-size: 14p
 <thead>
 <tr>
 <th>家庭／組別代號</th>
-<th style="text-align: center;">招牌</th>
-<th style="text-align: center;">排骨</th>
-<th style="text-align: center;">雞腿</th>
-<th style="text-align: center;">蛋奶素</th>
+<th style="text-align: center;">招牌雙拼<br>($125)</th>
+<th style="text-align: center;">雞腿飯<br>($110)</th>
+<th style="text-align: center;">排骨飯<br>($100)</th>
+<th style="text-align: center;">蛋奶素<br>($110)</th>
 <th style="text-align: center;">小計</th>
 <th style="text-align: center;">人數</th>
 <th>備註</th>
@@ -385,4 +390,6 @@ code { background: #f1f3f5; padding: 2px 6px; border-radius: 4px; font-size: 14p
 </tr>
 </tbody>
 </table>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="route-map.js"></script>
 </body></html>
