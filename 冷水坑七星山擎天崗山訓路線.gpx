@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="SmallTriathlon-MountainTraining" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>小鐵人 12/13 陽明山山訓（冷水坑-七星東主峰-擎天崗環形）</name>
+    <desc>8字型兩段式山訓路線：冷水坑 ⇄ 七星東峰 ⇄ 七星主峰 ⇄ 冷水坑 ⇄ 菁山吊橋 ⇄ 擎天崗環形步道 ⇄ 冷水坑（約10km）</desc>
+  </metadata>
+  <wpt lat="25.1666" lon="121.5637"><ele>745</ele><name>冷水坑旅客服務區（起終點／1號停車場）</name></wpt>
+  <wpt lat="25.1667" lon="121.5597"><ele>870</ele><name>夢幻湖觀景台</name></wpt>
+  <wpt lat="25.1705" lon="121.5578"><ele>1107</ele><name>七星山東峰</name></wpt>
+  <wpt lat="25.1708" lon="121.5535"><ele>1120</ele><name>七星山主峰</name></wpt>
+  <wpt lat="25.1670" lon="121.5656"><ele>730</ele><name>菁山吊橋</name></wpt>
+  <wpt lat="25.1673" lon="121.5744"><ele>770</ele><name>擎天崗遊客服務站</name></wpt>
+  <wpt lat="25.1645" lon="121.5785"><ele>785</ele><name>擎天崗環形步道（竹篙山叉路一帶）</name></wpt>
+  <trk>
+    <name>12/13 冷水坑-七星東主峰-擎天崗環形（約10km）</name>
+    <trkseg>
+      <trkpt lat="25.1666" lon="121.5637"><ele>745</ele></trkpt>
+      <trkpt lat="25.1667" lon="121.5597"><ele>870</ele></trkpt>
+      <trkpt lat="25.1688" lon="121.5582"><ele>960</ele></trkpt>
+      <trkpt lat="25.1705" lon="121.5578"><ele>1107</ele></trkpt>
+      <trkpt lat="25.1708" lon="121.5535"><ele>1120</ele></trkpt>
+      <trkpt lat="25.1705" lon="121.5578"><ele>1107</ele></trkpt>
+      <trkpt lat="25.1688" lon="121.5582"><ele>960</ele></trkpt>
+      <trkpt lat="25.1667" lon="121.5597"><ele>870</ele></trkpt>
+      <trkpt lat="25.1666" lon="121.5637"><ele>745</ele></trkpt>
+      <trkpt lat="25.1670" lon="121.5656"><ele>730</ele></trkpt>
+      <trkpt lat="25.1669" lon="121.5702"><ele>755</ele></trkpt>
+      <trkpt lat="25.1673" lon="121.5744"><ele>770</ele></trkpt>
+      <trkpt lat="25.1682" lon="121.5778"><ele>780</ele></trkpt>
+      <trkpt lat="25.1645" lon="121.5785"><ele>785</ele></trkpt>
+      <trkpt lat="25.1636" lon="121.5748"><ele>775</ele></trkpt>
+      <trkpt lat="25.1673" lon="121.5744"><ele>770</ele></trkpt>
+      <trkpt lat="25.1669" lon="121.5702"><ele>755</ele></trkpt>
+      <trkpt lat="25.1670" lon="121.5656"><ele>730</ele></trkpt>
+      <trkpt lat="25.1666" lon="121.5637"><ele>745</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
